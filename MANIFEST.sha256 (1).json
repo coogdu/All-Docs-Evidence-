@@ -1,0 +1,482 @@
+[
+  {
+    "relative_path": "Full_Forensic_Findings_Report.pdf",
+    "sha256": "0683d327c0770e52965fd31c8ff0eceb2a115ed2ddd755ee185714a07a12af1a",
+    "size_bytes": 3647,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "dnsnet-log.txt",
+    "sha256": "2e66dc9c8df9b43c09dc340a70b19469ea11ec6401ab324c107b14c05d732315",
+    "size_bytes": 26147,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "version.txt",
+    "sha256": "d84bdb34d4eeef4034d77e5403f850e35bc4a51b1143e3a83510e1aaad839748",
+    "size_bytes": 3,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "main_entry.txt",
+    "sha256": "98032ccde59b4110f08a1d81eb86ff1959e9f25b1c5fdd23875a4b25a7ce91d8",
+    "size_bytes": 13,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "dumpstate_log.txt",
+    "sha256": "6039f17b4ecf041f06e10330e8b745b8230e7e5c7a513587263dce1394fe0813",
+    "size_bytes": 17893,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "dnsnet-log (1).txt",
+    "sha256": "21c499397e8baca25662274b0e6d02af92c93f38d7ec748671c39f6488a39d83",
+    "size_bytes": 28326,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "March_2025_Cyber_Forensic_Report_Complete_APA.pdf",
+    "sha256": "7a68e1a413a3772d3f20dede20b6d1e8f98408f4c33d1bce8145fd47521aa19a",
+    "size_bytes": 5868,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "apex.txt",
+    "sha256": "b785c579bb005851d897d66a14ddf6971a62089fecb682fc240fd03160ec78a5",
+    "size_bytes": 101,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "checksums.txt",
+    "sha256": "4c338e1eabf22863376c1672c66415f347d2b666f1d19acb5e7998dbc4fd66db",
+    "size_bytes": 1628,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "log_events_tail.txt",
+    "sha256": "74bad254c0e84a7440ca0d128005f03ce68da890686ad1553db850530938dc92",
+    "size_bytes": 27245,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "packages_paths_installers.txt",
+    "sha256": "0f8ce659d04183e4840a5327a0eb8aec8d9cd82cabbae143b96bc56b5454bfb4",
+    "size_bytes": 140,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "props_integrity.txt",
+    "sha256": "e7d60ef33e872ac62adbd9d05c4acb07aa025167449bc2550a59880036857cf0",
+    "size_bytes": 206,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "selinux.txt",
+    "sha256": "caa851c90590796b7283c9027c8e2a6d517aafb1e5798d7a53529355299f5efb",
+    "size_bytes": 74,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "sensitive_parts.txt",
+    "sha256": "25d38cd2488f717d8f11721ccee211d53ec73d1c6a0d3c7201ce12af3a7ff887",
+    "size_bytes": 280,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "services_processes.txt",
+    "sha256": "fc74ab39bc7d7bf3b849da3af6aec47a10518f683024c670915d1dc8d166d1c4",
+    "size_bytes": 22638,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "Cross_Platform_Cyber_Anomaly_Continuity_With_Artifacts_Table_Timeline_BigPi_20250913_073257_0000.pdf",
+    "sha256": "724735633cb705a8e7c2d34ee4635da6df0983b81001bc8ec31873dfb66ce02a",
+    "size_bytes": 82222,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "Forced_to_Dream.docx_20250914_013856_0000.pdf",
+    "sha256": "98cf85b011b6f39b50132c14b77fb841362cc2d73676420e94193205a9dcff4c",
+    "size_bytes": 24673,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "File analysis summary.pdf",
+    "sha256": "b58a55d24951641efe305597f552c5317900709fa93d332aab1674a0cbe367d0",
+    "size_bytes": 58619,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "Agent mode explanation.pdf",
+    "sha256": "ba00038f92e6fc21a3369dd26a4ca6cff3fe3a24bcacc0fe9c495cfab32bd9f1",
+    "size_bytes": 136215,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "Forced_to_Dream.docx",
+    "sha256": "9d9249e1e674aa6d9cf0c161336ecdebed939730ab3610aaf86d76728be17e5e",
+    "size_bytes": 37457,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "Cross_Platform_Cyber_Anomaly_Continuity_With_Artifacts_Table_Timeline_BigPicture.docx",
+    "sha256": "739acbf71b7916f54ec6050647bdd2a7e036cbc95ff6ea155088130faebc5d8b",
+    "size_bytes": 40625,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "logcat.txt",
+    "sha256": "ca95b4629a830a1b97ab99adba5df66d871822f38ecd7ecc0bf055c956512453",
+    "size_bytes": 10154,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "preferences.txt",
+    "sha256": "5a450a59e7ac1baad3e12e0ec0dbfe40e7938bb1aa447d7ee1568a8b38123e15",
+    "size_bytes": 2211,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "properties.txt",
+    "sha256": "f9deaad05c9bf34a96019757e3ac6d3d83672e95e6045d67e122a4cb2476834c",
+    "size_bytes": 461,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "threadsDump.txt",
+    "sha256": "fcff452f041049c1eeec3fc83b0c91fc97d0b05bc906c69b41df342242d195f3",
+    "size_bytes": 63728,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "Motorola legal.pdf",
+    "sha256": "6bac69217c70507d2499e417d374be6cba88783aaa8fb130e41d9bc12bf98a2b",
+    "size_bytes": 42105,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "The email address --vaoighotline@va.docx",
+    "sha256": "48ebc4ffa89f6e9ad0ca1a64901bdb892e704e1504ce0e26024d2cd94476ae53",
+    "size_bytes": 7092,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "dumpstate_board.txt",
+    "sha256": "e6fad9cb7875a322578cd03ee7eab87996721f77fa61b27c0a01e9882538a729",
+    "size_bytes": 186545,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "INV78052143.pdf",
+    "sha256": "e69eb7584a0971717cb6c4e8d1c71c8ee8765574f7e6bd97367e3217b4eb79f4",
+    "size_bytes": 33646,
+    "modified_iso": "2025-10-16T20:27:21"
+  },
+  {
+    "relative_path": "dumpstate.txt",
+    "sha256": "fe2a5dfd2d4fa5999656c0ae35f263270ff18215b856c63c0299985b59671c5d",
+    "size_bytes": 107131255,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "Memory limitations explanation.pdf",
+    "sha256": "ebcf334e2cac921ba854cca8379b8180afd0eef09655e388d8d5c1ed39fa1bd5",
+    "size_bytes": 72792,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "Anomaly_Timeline_Exhibit.pdf",
+    "sha256": "ace6936f393e7a1e4dc43f5753f65764bd05227d03af5134e01dc5993a6b18f2",
+    "size_bytes": 3163,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "Memory limitations explanation - Copy.pdf",
+    "sha256": "ebcf334e2cac921ba854cca8379b8180afd0eef09655e388d8d5c1ed39fa1bd5",
+    "size_bytes": 72792,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "OIG_Complaint_FullPacket_TextPlusCharts_1758184332640.pdf",
+    "sha256": "6e26d936b00229055fbda71b0b6d3bd1b8a9c9e75d01c95c015ad4245aee0f15",
+    "size_bytes": 867033,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "March_2025_Cyber_Forensic_Report_APA_With_Present_Danger.pdf",
+    "sha256": "22a6286150fdb29c3773f0707bddc4f733e40ce3f77dfefad57a81a164fb215a",
+    "size_bytes": 7778,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "CP575Notice_1738600626928.pdf",
+    "sha256": "2c0a921e4295a05cd37dbea94d7efb82acb2e18f943fa7df86cda11805b52030",
+    "size_bytes": 14039,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "anamoly diagrams.pdf",
+    "sha256": "80f48c98c920d0056513daf8b40aa2cab144c9ad40865261eea30eb7c0c7670f",
+    "size_bytes": 3494,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "anamoly 1224diagrams.pdf",
+    "sha256": "204c56ce8b031fa0873cca57a580586d2d22bd4679ec2efdd93003f321a317c1",
+    "size_bytes": 3508,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "Dec12GalaxyFindings.pdf",
+    "sha256": "574d916d9e4cbf5c03a91eaf9bff1f674de97f8272e396ed5cb75a7decdb99d5",
+    "size_bytes": 5283,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "December bank statement-2025-09-22T10_27_20.167Z.pdf",
+    "sha256": "1a7cd985d2a16f88f7dfb5cc0c77358f39fc673c6668b0ebaa1cdaa1493aa19a",
+    "size_bytes": 185119,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "HEAP_Attribution_Card.txt",
+    "sha256": "c013a6bd57d89d1fb452b921afff6d89a73a271077f0051a0811f135e3736047",
+    "size_bytes": 850,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "G-HD10062825FL.pdf",
+    "sha256": "4fa42a9614f223230f59b333f92db35bae35b773259b469032a5c91c64ee8f7c",
+    "size_bytes": 269733,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "www.expedia.com-egti-LH5-HTM-N015.pdf",
+    "sha256": "c14237e982fae63940abbd325da5c93eff520619bd5998cc8941dffcb7d844a6",
+    "size_bytes": 45396,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "www.expedia.com-egti-LH5-HTM-N015-1.pdf",
+    "sha256": "4bb4d36636d0d12b4636583bd5a61860b5619f95153c0aa9ea61c7c8ba71b8ad",
+    "size_bytes": 45396,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "facebook_anomalies_report.pdf",
+    "sha256": "51a83bc7ff418d7f3fffbd1ce2e9850b142a9eb1b0d4b46e91fbc24d127f6532",
+    "size_bytes": 4786,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "ipconfig.all.txt",
+    "sha256": "58b74f99634e25ce62341d073de3cca844b137f151eb00209399057fe302196f",
+    "size_bytes": 508,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "forensic12capone.pdf",
+    "sha256": "434ee8cb7f5c4537a3b6fa0b948a72e67346f072952d63e6850aa9835c767039",
+    "size_bytes": 48190,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "chime doc.pdf",
+    "sha256": "a75abfe88f5ee6ed8b4aae8bf22ae5eebce859794b645c892652470ca544682e",
+    "size_bytes": 62442,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "Remote user Tap Jacking Data Collection.pdf",
+    "sha256": "21d7b5d410e8a1fbbf3d2f77adfdcbcb85c060f39d72d6aeab3aa41d7b4a30ea",
+    "size_bytes": 197542,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "main_entry (1).txt",
+    "sha256": "98032ccde59b4110f08a1d81eb86ff1959e9f25b1c5fdd23875a4b25a7ce91d8",
+    "size_bytes": 13,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "20170926 - Praecipe for Custody.pdf",
+    "sha256": "1d5b9f19b8ee99e223be652cda665ad209fd36ce1a52d1146b18073b0ee95181",
+    "size_bytes": 71991,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "Doc Aug 16, 2022, 11_20.pdf",
+    "sha256": "ee92531139afd528a78e880199a6002041746a4696aabafeff2057c97fd4b606",
+    "size_bytes": 651143,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "Chime_Dispute_Letter_Coogan_Duhart_AppendixA.pdf",
+    "sha256": "5acac61c9321fa23653121d1d97a097e8218a6bdd229285b8b50464367adb103",
+    "size_bytes": 4539,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "Chime_Dispute_Letter_CooganDuhart_FullFindings.pdf",
+    "sha256": "190d39f3d30d6d4588260447e230e70c4eaaeedf5bfaa8ec5915714ea67c4068",
+    "size_bytes": 5139,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "Aiden Duhart Agreed Parenting Plan 2017 FINAL.pdf",
+    "sha256": "0cc3d189d5e13b22fd9745acbd32b3af7343972c7d0e2991a2af1067e470230e",
+    "size_bytes": 530636,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "20170926 - Summons - Jessica Robinson.pdf",
+    "sha256": "46be7968be58568c7d0a6b899990aa856a6a2cd66c6c523013340aeb8c3e4013",
+    "size_bytes": 57976,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "20170926 - Verified Petition - Paternity.pdf",
+    "sha256": "02c4608db6a322558b17ae4787b4ea301ab99b3a030469a69141ad4571b060a2",
+    "size_bytes": 71283,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "Doc Aug 16, 2022, 11_18.pdf",
+    "sha256": "dddb29a38fac71ed482d8cc5097c5a2bd543909b7a77c1285e70d9dff9f5e66e",
+    "size_bytes": 365778,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "Doc Aug 16, 2022, 11_19.pdf",
+    "sha256": "aa6640d277814d36193ac62aab737809ce100494cc43531bc3d1c60f20a05ffa",
+    "size_bytes": 951964,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "861F4C1D-CF93-4377-855F-72E9424AC8A1.pdf",
+    "sha256": "59a2475e5c4907b6b6e0ee4510846b58ef5bff3ec055a71d4ffaecb18bfa7559",
+    "size_bytes": 329992,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "Doc Aug 16, 2022(2).pdf",
+    "sha256": "0e0d5171b63e5aa5f5c17caa26c65ee55337ff7a2381193b27c5c65f2bb59646",
+    "size_bytes": 462014,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "Doc Aug 16, 2022(1).pdf",
+    "sha256": "139ba2718e1810a9d0b54b13f9b4a75008ce978ad4c4fa6495c63012d25a7191",
+    "size_bytes": 573285,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "Police reprot 06102022.pdf",
+    "sha256": "3b36779207e0d46c60904c0d6472539eb1dff6d7107300e390fe87dd6fc55bed",
+    "size_bytes": 296140,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "contract-572083 (1).pdf",
+    "sha256": "2b4e252a7643cda2804d37f7ee9ade33053c33f2b1f3cc04effad0fbdd2260b2",
+    "size_bytes": 32021,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "anamoly repird 121924.pdf",
+    "sha256": "507fd70fa1ef0951c28d37cb0bcbfe304fd7dbe9340355b4616f63585e524580",
+    "size_bytes": 5410,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "The ZIP archive looks like a full Android bug report, containing a mix of-.docx",
+    "sha256": "07b6ea57e74ff43915cf13dc3633a5591cd550f81656350f6f2f10ccfc443d67",
+    "size_bytes": 80966,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "September bank statement-2025-09-22T10_28_23.889Z.pdf",
+    "sha256": "cf908f0e87fa8c9c43960d4b2815f91774bb73f88091bd704f09d995ba6f6170",
+    "size_bytes": 179476,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "September bank statement-2025-09-22T10_28_30.027Z.pdf",
+    "sha256": "d07ecc55671da901429a62326abec65646080a485d9fd5b7427c96e0ce50fda0",
+    "size_bytes": 179476,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "August bank statement-2025-09-22T10_30_21.217Z.pdf",
+    "sha256": "faa868b8c5fd84bbba954d53a90058e1a4328a63fa0aa503b3a001652b559131",
+    "size_bytes": 241084,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "Onboarding_Packet.pdf",
+    "sha256": "056a61d5dbb868ac63e5b6b6861f7e970b419cdc24c1184fee1f84b626afb7c6",
+    "size_bytes": 7872,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "financial_emails_thread_clean.pdf",
+    "sha256": "1c80b2f5d4e0703358bce64ec1e0ddb08e01542161c5642eebcae578e73c9731",
+    "size_bytes": 359722,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "Noteable Anamolies.pdf",
+    "sha256": "21d7b5d410e8a1fbbf3d2f77adfdcbcb85c060f39d72d6aeab3aa41d7b4a30ea",
+    "size_bytes": 197542,
+    "modified_iso": "2025-10-16T20:27:23"
+  },
+  {
+    "relative_path": "dumpstate (1).txt",
+    "sha256": "a8b653f98a8d6b4dccd30714275088cb2dd556ffd52df802ba5f3b2104f1e704",
+    "size_bytes": 112031216,
+    "modified_iso": "2025-10-16T20:27:24"
+  },
+  {
+    "relative_path": "IN THE SUPERIOR COURT OF DODGE COUNTY.docx",
+    "sha256": "643426c8ec1eda3166ce8b4c08bd80441c8b39ec667365e61447ae6e47bd8c36",
+    "size_bytes": 21468,
+    "modified_iso": "2025-10-16T20:27:24"
+  },
+  {
+    "relative_path": "Chime_Dispute_Letter_Coogan_Duhart_Oct2025.pdf",
+    "sha256": "62e039bbf9ccbe6480187b9cf0c7c677cd7e1a8538365f56db6a1aeca7b6a6bc",
+    "size_bytes": 4437,
+    "modified_iso": "2025-10-16T20:27:24"
+  },
+  {
+    "relative_path": "Kidnapping response.pdf",
+    "sha256": "3c94e681b4f17844312a94dd15bf742c1b148e3a8bec4e7c61ed3ca6fb8251d7",
+    "size_bytes": 93661,
+    "modified_iso": "2025-10-16T20:27:24"
+  },
+  {
+    "relative_path": "AIDEN DUHART CUSTODY PAPERWORK- ALL- COMBINED (1).pdf",
+    "sha256": "7737ab94aeac15f77a7ab5871d89c9bc48454fe1e54c94fa2aeb1b2aeb456890",
+    "size_bytes": 4355660,
+    "modified_iso": "2025-10-16T20:27:24"
+  },
+  {
+    "relative_path": "20170926 - Appearance.pdf",
+    "sha256": "411b035b1167f7bf8e5d7b0ff5a6862da9df73d8fac41349f8480b5217d1f6fa",
+    "size_bytes": 37718,
+    "modified_iso": "2025-10-16T20:27:24"
+  },
+  {
+    "relative_path": "Doc Aug 16, 2022, 11_17.pdf",
+    "sha256": "c574d8231f06e4323abd553062cb0dbd406442341ba230094c2bb4eb7c986c49",
+    "size_bytes": 889715,
+    "modified_iso": "2025-10-16T20:27:24"
+  },
+  {
+    "relative_path": "AIDEN DUHART CUSTODY PAPERWORK- ALL- COMBINED.pdf",
+    "sha256": "960ef97ce12f87f5b2704a6a802ce942dbfab2146cdeebf59fb68ff3f64d8639",
+    "size_bytes": 4355687,
+    "modified_iso": "2025-10-16T20:27:24"
+  }
+]
